@@ -721,15 +721,23 @@ h2,
 
 .dialog-body {
   display: grid;
-  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  grid-template-columns: minmax(0, 1fr);
   max-height: calc(min(900px, 100vh - 32px) - 72px);
   overflow-y: auto;
   overscroll-behavior: contain;
 }
 
+.dialog-body.has-gallery {
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+}
+
 .dialog-copy {
   padding: 26px;
   border-right: 1px solid var(--line);
+}
+
+.dialog-body:not(.has-gallery) .dialog-copy {
+  border: 0;
 }
 
 .dialog-copy h2 {
@@ -1335,8 +1343,11 @@ h2,
   }
 
   .dialog-body {
-    grid-template-columns: minmax(0, 1fr);
     max-height: calc(100vh - 82px);
+  }
+
+  .dialog-body.has-gallery {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .dialog-copy {

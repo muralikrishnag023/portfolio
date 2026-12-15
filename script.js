@@ -157,10 +157,11 @@
   const dialogFacts = document.getElementById("dialogFacts");
   const dialogLinks = document.getElementById("dialogLinks");
   const gallerySection = document.querySelector(".dialog-gallery-section");
+  const dialogBody = document.querySelector(".dialog-body");
   const projectGallery = document.getElementById("projectGallery");
   const dialogClose = document.getElementById("dialogClose");
 
-  if (projectDialog && dialogTitle && dialogCategory && dialogDescription && dialogFacts && dialogLinks && gallerySection && projectGallery && dialogClose) {
+  if (projectDialog && dialogTitle && dialogCategory && dialogDescription && dialogFacts && dialogLinks && gallerySection && dialogBody && projectGallery && dialogClose) {
     document.querySelectorAll("[data-project-detail]").forEach((button) => {
       button.addEventListener("click", () => {
         const project = projectDetails[button.dataset.projectDetail];
@@ -206,7 +207,9 @@
           projectGallery.append(figure);
         });
 
-        gallerySection.hidden = project.photos.length === 0;
+        const hasGallery = project.photos.length > 0;
+        gallerySection.hidden = !hasGallery;
+        dialogBody.classList.toggle("has-gallery", hasGallery);
         projectDialog.showModal();
       });
     });
