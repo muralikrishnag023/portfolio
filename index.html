@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f6f1" />
+  <title>Murali Krishna G — ECE Engineer &amp; Embedded Systems Portfolio</title>
+  <meta name="description" content="Murali Krishna G is an Electronics and Communication Engineering undergraduate at SRM IST, building embedded systems, soft robotics, biomedical wearables, and Edge AI hardware." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Murali Krishna G home">
+        <span class="brand-mark">M</span>
+        <span>Murali Krishna <span class="brand-initial">G.</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#patent">Research</a></li>
+          <li><a href="#credentials">Certificates</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-small btn-dark" href="Murali%20CV.pdf" target="_blank" rel="noopener noreferrer">Resume <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> B.Tech ECE · SRM Institute of Science and Technology · Chennai, India</p>
+          <h1 id="hero-title">Building useful things at the intersection of <em>hardware</em> and software.</h1>
+          <p class="hero-intro">
+            I’m Murali Krishna, an ECE undergraduate at SRM IST. I build embedded systems, bio-inspired soft robots, biomedical wearables, and Edge-AI hardware — from the first circuit to a working prototype.
+          </p>
+          <p class="hero-proof">
+            Expected to graduate in 2027 with a 9.13 CGPA. Named inventor on a published Indian patent for vision-guided robotic grasping; currently an EV Embedded Engineer Intern at Harvtech.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-dark" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="Murali%20CV.pdf" target="_blank" rel="noopener noreferrer">View resume <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-facts" aria-label="Portfolio highlights">
+            <div><strong>9.13</strong><span>ECE CGPA / 10</span></div>
+            <div><strong>01</strong><span>Published patent</span></div>
+            <div><strong>05</strong><span>Featured projects</span></div>
+          </div>
+        </div>
+        <figure class="portrait-wrap">
+          <img class="portrait" src="profile/murali.png" alt="Portrait of Murali Krishna G" />
+          <figcaption class="portrait-note"><span class="portrait-note-dot"></span> Open to embedded, robotics &amp; hardware roles</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">01 / Selected work</p>
+            <h2 id="projects-title">A few things I’ve been building.</h2>
+          </div>
+          <p class="section-intro">Prototypes across soft robotics, embedded systems, biomedical sensing, and IoT.</p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All work</button>
+          <button class="filter-btn" type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
+          <button class="filter-btn" type="button" data-filter="biomed" aria-pressed="false">Biomedical</button>
+          <button class="filter-btn" type="button" data-filter="iot" aria-pressed="false">Embedded &amp; IoT</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-featured" data-category="robotics">
+            <a class="project-image-link" href="FlexiGrip/PATENT1.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open FlexiGrip patent">
+              <img class="project-image" src="Preview%20image/Flexi%20Outro.jpeg" alt="FlexiGrip soft robotic gripper prototype" loading="lazy" />
+              <span class="image-label">01 / Patent-published project</span>
+            </a>
+            <div class="project-content">
+              <div class="project-meta"><span>2026</span><span>Soft robotics · Computer vision</span></div>
+              <h3>FlexiGrip</h3>
+              <p class="project-subtitle">An octopus-inspired soft robotic gripper.</p>
+              <p>Designed and fabricated a roughly 10 g tendon-driven tentacle that uses ESP32-CAM vision and a Python/OpenCV shape-classification pipeline to guide servo actuation over UART.</p>
+              <div class="project-highlights"><span>731 g payload</span><span>~280 ms latency</span><span>&gt;90% detection</span></div>
+              <div class="tag-list"><span>ESP32-CAM</span><span>OpenCV</span><span>MG995R</span><span>3D CAD</span></div>
+              <a class="project-link" href="FlexiGrip/PATENT1.pdf" target="_blank" rel="noopener noreferrer">Patent record <span aria-hidden="true">↗</span></a>
+              <button class="read-more-btn" type="button" data-project-detail="flexigrip" aria-haspopup="dialog">Read more <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="project-card project-featured" data-category="biomed iot">
+            <a class="project-image-link" href="Preview%20image/Cardioresp.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open CardioResp preview">
+              <img class="project-image" src="Preview%20image/Cardioresp.jpeg" alt="CardioResp wearable health monitoring prototype" loading="lazy" />
+              <span class="image-label">02 / Biomedical wearable</span>
+            </a>
+            <div class="project-content">
+              <div class="project-meta"><span>2026</span><span>Biomedical · Mobile app</span></div>
+              <h3>CardioResp</h3>
+              <p class="project-subtitle">Wearable health tracking and emergency alerts.</p>
+              <p>A compact ESP32-C6 wearable for ECG, SpO2, heart rate, blood pressure, and temperature, paired with a live-monitoring app, bilingual AI assistant, medicine reminders, and GPS SOS alerts.</p>
+              <div class="project-highlights"><span>ECG + SpO2</span><span>English &amp; Tamil AI</span><span>GPS SOS</span></div>
+              <div class="tag-list"><span>ESP32-C6</span><span>AD8232</span><span>BLE / Wi-Fi</span><span>Health app</span></div>
+              <button class="read-more-btn" type="button" data-project-detail="cardioresp" aria-haspopup="dialog">Read more <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="project-card project-featured" data-category="robotics iot">
+            <a class="project-image-link" href="Preview%20image/Desk%20Robot%20outro.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Open MOTONAV preview">
+              <img class="project-image" src="Preview%20image/Desk%20Robot%20outro.jpeg" alt="MOTONAV tracked desk companion robot" loading="lazy" />
+              <span class="image-label">03 / Desktop robotics</span>
+            </a>
+            <div class="project-content">
+              <div class="project-meta"><span>2026</span><span>Robotics · Embedded systems</span></div>
+              <h3>MOTONAV</h3>
+              <p class="project-subtitle">A tracked desk companion that can find things.</p>
+              <p>Built a tracked desktop robot that indexes desk objects and locates requested items, with a custom 3D-printed chassis, ESP32 firmware, motor control, wireless communication, and round display UI.</p>
+              <div class="project-highlights"><span>Object indexing</span><span>Tracked chassis</span><span>Round display UI</span></div>
+              <div class="tag-list"><span>ESP32 C++</span><span>Wi-Fi / BLE</span><span>3D printing</span></div>
+              <button class="read-more-btn" type="button" data-project-detail="motonav" aria-haspopup="dialog">Read more <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="project-card project-text-only" data-category="iot">
+            <div class="text-project-index">04</div>
+            <div class="project-content">
+              <div class="project-meta"><span>2025</span><span>Autonomous perimeter IoT</span></div>
+              <h3>S.P.I.T.A.S</h3>
+              <p class="project-subtitle">Solar Impact Alert System.</p>
+              <p>A self-powered ESP32-C6 security node combining impact sensing, solar energy harvesting, and Li-Po management. Deep-sleep operation draws about 15 μA and sends alerts in under two seconds to a Flask dashboard.</p>
+              <div class="tag-list"><span>ESP32-C6</span><span>Solar + Li-Po</span><span>Wi-Fi 6</span><span>Flask</span></div>
+              <button class="read-more-btn" type="button" data-project-detail="spitas" aria-haspopup="dialog">Read more <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="project-card project-text-only" data-category="biomed iot">
+            <div class="text-project-index">05</div>
+            <div class="project-content">
+              <div class="project-meta"><span>2024</span><span>Sensors &amp; instrumentation</span></div>
+              <h3>Turbidity Meter</h3>
+              <p class="project-subtitle">An Arduino-based water quality checker.</p>
+              <p>Built an optical water-quality analyzer that samples an analog turbidity sensor, classifies water as Safe, Moderate, or Danger, and displays the live result. Exhibited at SRM Project Expo 2024.</p>
+              <div class="tag-list"><span>Arduino Uno</span><span>Analog ADC</span><span>Turbidity sensor</span><span>LCD</span></div>
+              <a class="project-link" href="Certificates/Project%20Expo-%20Turbidity%20Meter.jpeg" target="_blank" rel="noopener noreferrer">Expo certificate <span aria-hidden="true">↗</span></a>
+              <button class="read-more-btn" type="button" data-project-detail="turbidity" aria-haspopup="dialog">Read more <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">02 / Experience</p>
+            <h2 id="experience-title">Learning by doing.</h2>
+          </div>
+          <p class="section-intro">Internships and hands-on training across EV engineering, robotics, data, and telecom.</p>
+        </div>
+
+        <div class="experience-list">
+          <article class="experience-item">
+            <div class="experience-date">08/2026 — Present</div>
+            <div class="experience-main">
+              <h3>EV Embedded Engineer Intern</h3>
+              <p class="experience-company">Harvtech Private Limited <span>· Ambattur, Chennai</span></p>
+              <p>Integrating automotive sensors and developing a digital EV instrument cluster over CAN and UART. Also supporting visual navigation and BLDC control for an autonomous rover platform, bench testing, and product documentation.</p>
+            </div>
+            <a class="document-link" href="Intern/Harvtech%20Offer%20letter.pdf" target="_blank" rel="noopener noreferrer">Offer letter <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-date">12/2025 — 03/2026</div>
+            <div class="experience-main">
+              <h3>Research &amp; Development Team Lead</h3>
+              <p class="experience-company">Orion AI Private Limited <span>· Chennai</span></p>
+              <p>Led student R&amp;D into bio-inspired soft robotics, pneumatic actuation, and hybrid mechanisms. Evaluated elastomers and embedded sensors, and authored a rescue-robot proposal that secured IIT Madras funding.</p>
+            </div>
+            <a class="document-link" href="Intern/Orion%20Intern.pdf" target="_blank" rel="noopener noreferrer">Certificate <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-date">06/2025 — 07/2025</div>
+            <div class="experience-main">
+              <h3>Data Analyst Intern</h3>
+              <p class="experience-company">Beau Roi Technologies Private Limited <span>· Chennai</span></p>
+              <p>Built a document-ingestion workflow combining machine learning and Tesseract OCR to extract image text into structured Excel workbooks; cleaned, normalized, and validated the resulting datasets.</p>
+            </div>
+            <a class="document-link" href="Intern/Beau%20Roi%20TPL%20-%20Murali%20Krishna%20G%20-%20Internship%20Completion%20Certificate.pdf" target="_blank" rel="noopener noreferrer">Certificate <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="experience-item">
+            <div class="experience-date">09/2024 — 12/2024</div>
+            <div class="experience-main">
+              <h3>In-Plant Trainee, Signal &amp; Telecom</h3>
+              <p class="experience-company">Southern Railway <span>· Chennai Division</span></p>
+              <p>Studied railway telecommunication networks, multiplexing and signal conversion, interlocking, track-circuit train detection, and wayside electrical power distribution.</p>
+            </div>
+            <a class="document-link" href="Intern/Railway%20in-plant.jpeg" target="_blank" rel="noopener noreferrer">Certificate <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="patent" aria-labelledby="patent-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">03 / Research &amp; recognition</p>
+            <h2 id="patent-title">Ideas built to make an impact.</h2>
+          </div>
+          <p class="section-intro">Published intellectual property, conference presentations, and student research.</p>
+        </div>
+
+        <article class="patent-card">
+          <div class="patent-topline"><span>Indian patent published</span><span>Application 202641109946</span></div>
+          <div class="patent-content">
+            <div>
+              <h3>FlexiGrip — Real-Time Intelligent Grip Control and Monitoring Device</h3>
+              <p class="patent-date">Published 18 September 2026 · Issue 38/2026, page 1397 · Field: Electronics</p>
+              <p>Lead named inventor on an ordinary patent application jointly filed by SRM Institute of Science and Technology (Ramapuram) and Easwari Engineering College. The invention covers an autonomous, bio-inspired gripper combining ESP32-CAM video, OpenCV shape recognition, serial decision dispatch, and PWM tendon actuation.</p>
+              <div class="patent-links">
+                <a class="btn btn-small btn-dark" href="FlexiGrip/PATENT1.pdf" target="_blank" rel="noopener noreferrer">Patent status</a>
+                <a class="text-link" href="FlexiGrip/DOCUMENT1.pdf" target="_blank" rel="noopener noreferrer">Specification &amp; claims ↗</a>
+                <a class="text-link" href="FlexiGrip/PROOF1.pdf" target="_blank" rel="noopener noreferrer">Inventor proof ↗</a>
+                <a class="text-link" href="FlexiGrip/DOC4.pdf" target="_blank" rel="noopener noreferrer">Publication ↗</a>
+              </div>
+            </div>
+            <div class="patent-facts">
+              <div><span>Role</span><strong>Lead named inventor</strong></div>
+              <div><span>Claims</span><strong>9 claims</strong></div>
+              <div><span>Status</span><strong>Published · Awaiting RFE</strong></div>
+            </div>
+          </div>
+        </article>
+
+        <div class="research-grid">
+          <article class="research-card">
+            <p class="eyebrow">FEB 2025 · ICHSM-2025</p>
+            <h3>Powering Earth’s Future: Renewable Energy Innovations from Parker Solar Probe</h3>
+            <p>Oral paper at the 3rd International Conference on Hierarchically Structured Materials, sponsored by TNSCST at SRM IST.</p>
+            <a class="document-link" href="Certificates/International%20Conference.jpeg" target="_blank" rel="noopener noreferrer">Conference certificate ↗</a>
+          </article>
+          <article class="research-card">
+            <p class="eyebrow">2025 · NATIONAL CONFERENCE</p>
+            <h3>Revolutionizing Solar Thermal Energy Systems with Breakthrough Optical and Material Innovations</h3>
+            <p>Technical review of optical and material innovations for solar thermal energy at the National Conference on Recent Trends in Electrical, Communication and Computer Engineering.</p>
+          </article>
+          <article class="research-card">
+            <p class="eyebrow">2024 · IEI-ECE SRM IST</p>
+            <h3>2D Materials &amp; Department Ideathon</h3>
+            <p>Presented a poster on emerging applications of 2D materials in nanoelectronics and secured first place in the IEI-ECE Ideathon.</p>
+            <a class="document-link" href="Certificates/Poster%20presentation.jpeg" target="_blank" rel="noopener noreferrer">Ideathon certificate ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">04 / Toolkit</p>
+            <h2 id="skills-title">The tools behind the prototypes.</h2>
+          </div>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group"><h3>Embedded &amp; hardware</h3><div class="tag-list"><span>ESP32 / ESP32-C6 / ESP32-CAM</span><span>Arduino Uno</span><span>KiCad</span><span>Fusion 360</span><span>3D printing</span><span>BLDC &amp; servo</span><span>AD8232 / MAX30102</span><span>Li-Po &amp; solar BMS</span></div></article>
+          <article class="skill-group"><h3>ECE &amp; protocols</h3><div class="tag-list"><span>CAN</span><span>UART / SPI / I2C</span><span>Wi-Fi 6 / BLE</span><span>PWM</span><span>Verilog / VLSI</span><span>Analog &amp; digital circuits</span><span>Signal processing</span><span>Communication networks</span></div></article>
+          <article class="skill-group"><h3>Programming &amp; tools</h3><div class="tag-list"><span>C / C++</span><span>Python</span><span>MATLAB</span><span>Assembly</span><span>OpenCV</span><span>PySerial</span><span>Tesseract OCR</span><span>Flask</span><span>Git / GitHub</span></div></article>
+          <article class="skill-group"><h3>Leadership &amp; communication</h3><div class="tag-list"><span>IoT Domain Lead, DIPP</span><span>R&amp;D team leadership</span><span>Patent writing</span><span>Design thinking</span><span>English · IELTS 7.0 / C1</span><span>Telugu · Native</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="credentials" aria-labelledby="credentials-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-eyebrow">05 / Certificates</p>
+            <h2 id="credentials-title">Learning, recognized.</h2>
+          </div>
+          <p class="section-intro">Selected certifications, workshops, conferences, and awards. Open a record to view the original document.</p>
+        </div>
+        <div class="filter-row certificate-filters" role="group" aria-label="Filter certificates">
+          <button class="cert-filter-btn active" type="button" data-cert-filter="all" aria-pressed="true">All certificates</button>
+          <button class="cert-filter-btn" type="button" data-cert-filter="ece" aria-pressed="false">ECE &amp; hardware</button>
+          <button class="cert-filter-btn" type="button" data-cert-filter="ai" aria-pressed="false">AI &amp; design</button>
+          <button class="cert-filter-btn" type="button" data-cert-filter="awards" aria-pressed="false">Awards &amp; events</button>
+        </div>
+        <div class="certificates-grid">
+          <article class="certificate-card" data-cert-category="ece"><p class="eyebrow">THINGQBATOR · NASSCOM · CISCO</p><h3>PCB Architecture and Design</h3><p>PCB layout, schematic architecture, and hardware design.</p><a href="Certificates/PCB%20Design.pdf" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="ece"><p class="eyebrow">THINGQBATOR · NASSCOM · CISCO</p><h3>CAD and 3D Printing</h3><p>3D mechanical modeling and additive manufacturing for prototypes.</p><a href="Certificates/CAD%20and%203D%20printing.pdf" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="ece"><p class="eyebrow">SIMPLILEARN SKILLUP · 2026</p><h3>VLSI Course</h3><p>Digital integrated circuit design and VLSI fundamentals.</p><a href="Certificates/VLSI%20course.pdf" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="ece"><p class="eyebrow">NPTEL · IIT KHARAGPUR · 2025</p><h3>Communication Networks</h3><p>Proctored 12-week IIT Kharagpur certification.</p><a href="Certificates/Communication%20Nptel.pdf" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="ece"><p class="eyebrow">OPTICA · OPTIWAVE · 2024</p><h3>Photonics &amp; Photovoltaic Devices</h3><p>WOPPD two-day workshop, SRM IST.</p><a href="Certificates/Photonics%20workshop.jpeg" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="ai"><p class="eyebrow">IBM SKILLSBUILD · 2026</p><h3>Getting Started with Artificial Intelligence</h3><p>IBM SkillsBuild credential in AI workflows and model fundamentals.</p><a href="Certificates/IBMDesign20260109-31-f25nx9.pdf" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="ai"><p class="eyebrow">NPTEL ELITE · IIT MADRAS · 2024</p><h3>Design Thinking — A Primer</h3><p>IIT Madras Elite certification, 75%.</p><a href="Certificates/Design%20Thinking%20Nptel.pdf" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="ai"><p class="eyebrow">IETE STUDENT FORUM · 2024</p><h3>Code Craft — Machine Learning Workshop</h3><p>Hands-on ML workshop organized by IETE-ECE at SRM IST.</p><a href="Certificates/ML%20workshop.jpeg" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="ai"><p class="eyebrow">MYCAPTAIN · 2024</p><h3>UI &amp; UX Design Course</h3><p>Interface and human-centered product design certification.</p><a href="Certificates/UIUX.pdf" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="awards"><p class="eyebrow">SIMATS ENGINEERING · 2026</p><h3>TECHNOVA National Hackathon</h3><p>Team Butter Biscuits, Dept. of Green Electronics, SIMATS.</p><a href="Certificates/SIMAT.pdf" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="awards"><p class="eyebrow">ICHSM-2025 · 2025</p><h3>3rd International Conference</h3><p>Oral paper presentation on renewable energy innovations.</p><a href="Certificates/International%20Conference.jpeg" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="awards"><p class="eyebrow">IEI-ECE SRM IST · 2024</p><h3>First Place — Department Ideathon</h3><p>IEI-ECE Department Ideathon, SRM IST Ramapuram.</p><a href="Certificates/Poster%20presentation.jpeg" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="awards"><p class="eyebrow">SRM ECE &amp; E&amp;T · 2024</p><h3>Project Expo — Turbidity Meter</h3><p>Exhibited an Arduino-based optical water quality analyzer.</p><a href="Certificates/Project%20Expo-%20Turbidity%20Meter.jpeg" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+          <article class="certificate-card" data-cert-category="awards"><p class="eyebrow">LIONS INTERNATIONAL · 2025</p><h3>Leo Club Community Connect</h3><p>Six-week community welfare and clean-up service program.</p><a href="Certificates/Leo%20Club%20certificate.jpeg" target="_blank" rel="noopener noreferrer">Open certificate ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">06 / Say hello</p>
+          <h2 id="contact-title">Let’s make something that matters.</h2>
+          <p class="contact-copy">Interested in embedded firmware, EV electronics, soft robotics R&amp;D, or Edge-AI hardware? I’d be glad to hear from you.</p>
+          <a class="btn btn-light" href="mailto:muralikrishnag023@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-details">
+          <a href="mailto:muralikrishnag023@gmail.com"><span>Email</span>muralikrishnag023@gmail.com</a>
+          <a href="tel:+917397334885"><span>Phone</span>+91 73973 34885</a>
+          <a href="https://github.com/muralikrishnag023" target="_blank" rel="noopener noreferrer"><span>GitHub</span>github.com/muralikrishnag023 ↗</a>
+          <p><span>Based in</span>Chennai, Tamil Nadu, India</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Murali Krishna G · B.Tech ECE, SRM Institute of Science and Technology</p>
+      <div><a href="#top">Back to top ↑</a><a href="Murali%20CV.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a></div>
+    </div>
+  </footer>
+
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div>
+          <p class="eyebrow">Project details</p>
+          <span id="dialogCategory"></span>
+        </div>
+        <button class="dialog-close" id="dialogClose" type="button" aria-label="Close project details">&times;</button>
+      </header>
+      <div class="dialog-body">
+        <section class="dialog-copy">
+          <h2 id="dialogTitle"></h2>
+          <p id="dialogDescription"></p>
+          <div class="dialog-facts" id="dialogFacts"></div>
+          <div class="dialog-links" id="dialogLinks"></div>
+        </section>
+        <section class="dialog-gallery-section" aria-labelledby="dialogGalleryTitle">
+          <div class="dialog-gallery-heading">
+            <p class="eyebrow">Behind the build</p>
+            <h3 id="dialogGalleryTitle">Project photos</h3>
+          </div>
+          <p class="gallery-empty" id="galleryEmpty" hidden>No project photos were found in the supplied folder for this project.</p>
+          <div class="dialog-gallery" id="projectGallery"></div>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
