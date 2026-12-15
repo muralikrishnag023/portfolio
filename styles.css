@@ -837,15 +837,6 @@ h2,
   font-size: 0.62rem;
 }
 
-.gallery-empty {
-  margin: 0;
-  padding: 14px;
-  border: 1px dashed #c9cbbf;
-  border-radius: 9px;
-  color: var(--muted);
-  font-size: 0.79rem;
-}
-
 /* Experience */
 .experience-list {
   border-top: 1px solid #d5d8ce;
